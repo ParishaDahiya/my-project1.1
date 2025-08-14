@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+  
+
+  </style>
+</head>
+<body style="background-color:chartreuse">
+
+<body>
+<form action="/hii.html">
+    <h3>Registration Page</h3>
+    <label>Name:</label>
+    <input type="text" placeholder="Enter your name" required><br><br>
+    <label>Email:</label>
+    <input type="email" placeholder="Enter your email" required><br><br>
+    <label>Age:</label>
+    <input type="Number" placeholder="Enter your age" required><br><br>
+    <label>DOB:</label>
+    <input type="month" placeholder="Enter your DOB"
+    <label>DOB:</label>
+    <input type="datetime-local" placeholder="Enter your DOB"
+    <label>DOB:</label>
+    <input type="date" placeholder="Enter your DOB" required><br><br>
+    <label>Address:</label>
+    <textarea></textarea>
+    <input type="text" placeholder="Enter your address" required><br><br>
+    <br><label>Gender:</label>
+    <input type="radio"name="gender"value="male">Male
+    <input type="radio"name="gender"value="female">Female
+    <br><br>
+    <label>Qualification:</label>
+    <select>
+    <option>Select any one</option>
+    <option>BE</option>
+    <option>BTECH</option>
+    <option>MBA</option>
+    </select><br><br>
+    <label>Skills:</label>
+
+    <input type="checkbox">Java
+    <input type="checkbox">Python
+    <input type="checkbox">C++
+    <input type="checkbox">C<br><br>
+    
+    <!--<input type="submit">-->
+    <button type="submit">Register</button>
+
+  </form>
+
+</body>
+</html>

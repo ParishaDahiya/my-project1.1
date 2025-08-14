@@ -1,0 +1,8 @@
+form{
+    text-align: center;
+    background-color:rgba(255, 0, 255, 0.189);
+    border-style: solid;
+    animation-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+    transition: ;
+    
+}
